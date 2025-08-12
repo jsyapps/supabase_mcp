@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "tutoring-crm-supabase": {
+      "command": "node",
+      "args": ["/Users/jessychen/Desktop/projects/tutoring_crm/supabase_mcp/dist/index.js"],
+      "env": {
+        "SUPABASE_URL": "https://gtvhphbolcnrfjrndybi.supabase.co",
+        "SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imd0dmhwaGJvbGNucmZqcm5keWJpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTI2MjExMDAsImV4cCI6MjA2ODE5NzEwMH0.mmlCr6Wipxe_UxDJXeAA_CcgBvqMdBWJ1nb-rD6dL0w",
+        "SUPABASE_SERVICE_ROLE_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imd0dmhwaGJvbGNucmZqcm5keWJpIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc1MjYyMTEwMCwiZXhwIjoyMDY4MTk3MTAwfQ.y2Xeuhpoh_hsRbMVyMIncV3nKpGR8QIgp96E4lEwerg"
+      }
+    }
+  }
+}
